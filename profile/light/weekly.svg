@@ -77,7 +77,7 @@
 <rect class="bar" style="animation-delay: 982ms" x="411.5" y="60.0" width="5.9" height="100.0" rx="1.5" fill="#0b7285" fill-opacity="1"/>
 <rect class="bar" style="animation-delay: 1000ms" x="419.4" y="94.1" width="5.9" height="65.9" rx="1.5" fill="#0b7285" fill-opacity="0.55"/>
 <rect class="bar" style="animation-delay: 1018ms" x="427.3" y="130.3" width="5.9" height="29.7" rx="1.5" fill="#0b7285" fill-opacity="0.55"/>
-<rect class="bar" style="animation-delay: 1036ms" x="435.1" y="152.4" width="5.9" height="7.6" rx="1.5" fill="#0b7285" fill-opacity="0.55"/>
+<rect class="bar" style="animation-delay: 1036ms" x="435.1" y="150.4" width="5.9" height="9.6" rx="1.5" fill="#0b7285" fill-opacity="0.55"/>
 <text class="small" x="414.5" y="54" text-anchor="middle">4k</text>
 <text class="small" x="25" y="178">a year ago</text>
 <text class="small" x="442" y="178" text-anchor="end">this week</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Most Used Languages</title>
-<desc id="desc">TypeScript 46.52%, HTML 25.20%, JavaScript 18.18%, Monkey C 7.26%, CSS 1.12%, Mustache 0.91%, Shell 0.66%, Makefile 0.14%</desc>
+<desc id="desc">TypeScript 41.29%, HTML 22.36%, Monkey C 16.34%, JavaScript 16.13%, Python 1.20%, CSS 0.99%, Shell 0.87%, Mustache 0.81%</desc>
 <style>
   .header { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #7cebf5; }
   .stat { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #e6edf3; }
@@ -30,13 +30,13 @@
 <rect x="0.5" y="0.5" rx="6" width="466" height="194" fill="#151b23" stroke="#3d444d"/>
 <text class="header" x="25" y="35">Most Used Languages</text>
 <clipPath id="bar"><rect x="25" y="55" width="417" height="8" rx="5"/></clipPath>
-<g clip-path="url(#bar)"><rect class="grow-x" style="animation-delay: 200ms" x="25" y="55" width="194.00843886511052" height="8" fill="#3178c6"/><rect class="grow-x" style="animation-delay: 588ms" x="219.00843886511052" y="55" width="105.07902381267559" height="8" fill="#e34c26"/><rect class="grow-x" style="animation-delay: 798ms" x="324.0874626777861" y="55" width="75.80047875391608" height="8" fill="#f1e05a"/><rect class="grow-x" style="animation-delay: 950ms" x="399.8879414317022" y="55" width="30.292080336525025" height="8" fill="#8D6747"/><rect class="grow-x" style="animation-delay: 1010ms" x="430.1800217682272" y="55" width="4.6654311726897" height="8" fill="#663399"/><rect class="grow-x" style="animation-delay: 1020ms" x="434.8454529409169" y="55" width="3.812896203797673" height="8" fill="#724b3b"/><rect class="grow-x" style="animation-delay: 1027ms" x="438.6583491447146" y="55" width="2.7487608289576255" height="8" fill="#89e051"/><rect class="grow-x" style="animation-delay: 1033ms" x="441.4071099736722" y="55" width="0.5928900263277883" height="8" fill="#427819"/></g>
-<g class="fade-in" style="animation-delay: 400ms"><circle cx="30" cy="86" r="5" fill="#3178c6"/><text class="label" x="40" y="90">TypeScript 46.52%</text></g>
-<g class="fade-in" style="animation-delay: 490ms"><circle cx="30" cy="111" r="5" fill="#e34c26"/><text class="label" x="40" y="115">HTML 25.20%</text></g>
-<g class="fade-in" style="animation-delay: 580ms"><circle cx="30" cy="136" r="5" fill="#f1e05a"/><text class="label" x="40" y="140">JavaScript 18.18%</text></g>
-<g class="fade-in" style="animation-delay: 670ms"><circle cx="30" cy="161" r="5" fill="#8D6747"/><text class="label" x="40" y="165">Monkey C 7.26%</text></g>
-<g class="fade-in" style="animation-delay: 760ms"><circle cx="250" cy="86" r="5" fill="#663399"/><text class="label" x="260" y="90">CSS 1.12%</text></g>
-<g class="fade-in" style="animation-delay: 850ms"><circle cx="250" cy="111" r="5" fill="#724b3b"/><text class="label" x="260" y="115">Mustache 0.91%</text></g>
-<g class="fade-in" style="animation-delay: 940ms"><circle cx="250" cy="136" r="5" fill="#89e051"/><text class="label" x="260" y="140">Shell 0.66%</text></g>
-<g class="fade-in" style="animation-delay: 1030ms"><circle cx="250" cy="161" r="5" fill="#427819"/><text class="label" x="260" y="165">Makefile 0.14%</text></g>
+<g clip-path="url(#bar)"><rect class="grow-x" style="animation-delay: 200ms" x="25" y="55" width="172.17778602064803" height="8" fill="#3178c6"/><rect class="grow-x" style="animation-delay: 544ms" x="197.17778602064803" y="55" width="93.25508613497253" height="8" fill="#e34c26"/><rect class="grow-x" style="animation-delay: 731ms" x="290.43287215562054" y="55" width="68.14698802257773" height="8" fill="#8D6747"/><rect class="grow-x" style="animation-delay: 867ms" x="358.57986017819826" y="55" width="67.27108721403918" height="8" fill="#f1e05a"/><rect class="grow-x" style="animation-delay: 1002ms" x="425.85094739223746" y="55" width="5.005017877480249" height="8" fill="#3572A5"/><rect class="grow-x" style="animation-delay: 1012ms" x="430.85596526971773" y="55" width="4.140457058694917" height="8" fill="#663399"/><rect class="grow-x" style="animation-delay: 1020ms" x="434.9964223284126" y="55" width="3.6197247292271513" height="8" fill="#89e051"/><rect class="grow-x" style="animation-delay: 1027ms" x="438.61614705763975" y="55" width="3.3838529423602193" height="8" fill="#724b3b"/></g>
+<g class="fade-in" style="animation-delay: 400ms"><circle cx="30" cy="86" r="5" fill="#3178c6"/><text class="label" x="40" y="90">TypeScript 41.29%</text></g>
+<g class="fade-in" style="animation-delay: 490ms"><circle cx="30" cy="111" r="5" fill="#e34c26"/><text class="label" x="40" y="115">HTML 22.36%</text></g>
+<g class="fade-in" style="animation-delay: 580ms"><circle cx="30" cy="136" r="5" fill="#8D6747"/><text class="label" x="40" y="140">Monkey C 16.34%</text></g>
+<g class="fade-in" style="animation-delay: 670ms"><circle cx="30" cy="161" r="5" fill="#f1e05a"/><text class="label" x="40" y="165">JavaScript 16.13%</text></g>
+<g class="fade-in" style="animation-delay: 760ms"><circle cx="250" cy="86" r="5" fill="#3572A5"/><text class="label" x="260" y="90">Python 1.20%</text></g>
+<g class="fade-in" style="animation-delay: 850ms"><circle cx="250" cy="111" r="5" fill="#663399"/><text class="label" x="260" y="115">CSS 0.99%</text></g>
+<g class="fade-in" style="animation-delay: 940ms"><circle cx="250" cy="136" r="5" fill="#89e051"/><text class="label" x="260" y="140">Shell 0.87%</text></g>
+<g class="fade-in" style="animation-delay: 1030ms"><circle cx="250" cy="161" r="5" fill="#724b3b"/><text class="label" x="260" y="165">Mustache 0.81%</text></g>
 </svg>

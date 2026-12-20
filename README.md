@@ -3,8 +3,8 @@
      ?v= changes on every refresh so browsers fetch the new cards instead of reusing cached ones.
      Grid cards are 410px wide so two fit side by side next to the 824px banner, and wrap to one per row on narrow screens. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ssbarbee.github.io/ssbarbee/dark/banner.svg?v=202612201025">
-  <img alt="Filip Bozhinovski, product engineer from Skopje. The banner shows the Skopje sky, refreshed every hour, and the city windows light up with recent contributions." src="https://ssbarbee.github.io/ssbarbee/light/banner.svg?v=202612201025" width="824">
+  <source media="(prefers-color-scheme: dark)" srcset="https://ssbarbee.github.io/ssbarbee/dark/banner.svg?v=202612201313">
+  <img alt="Filip Bozhinovski, product engineer from Skopje. The banner shows the Skopje sky, refreshed every hour, and the city windows light up with recent contributions." src="https://ssbarbee.github.io/ssbarbee/light/banner.svg?v=202612201313" width="824">
 </picture>
 
 <p>
@@ -16,23 +16,23 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/about.svg?v=202612201025">
-    <img alt="About: Exploring AI&#x2F;ML tooling and integrations; Open to collaborating on open source; Ask me anything frontend: React, TypeScript, Next.js; Off the keyboard: half-marathons and chess" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/about.svg?v=202612201025" width="410">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/about.svg?v=202612201313">
+    <img alt="About: Exploring AI&#x2F;ML tooling and integrations; Open to collaborating on open source; Ask me anything frontend: React, TypeScript, Next.js; Off the keyboard: half-marathons and chess" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/about.svg?v=202612201313" width="410">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/stats.svg?v=202612201025">
-    <img alt="ssbarbee's GitHub stats" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/stats.svg?v=202612201025" width="410">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/stats.svg?v=202612201313">
+    <img alt="ssbarbee's GitHub stats" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/stats.svg?v=202612201313" width="410">
   </picture>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/top-langs.svg?v=202612201025">
-    <img alt="ssbarbee's most used languages" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/top-langs.svg?v=202612201025" width="410">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/top-langs.svg?v=202612201313">
+    <img alt="ssbarbee's most used languages" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/top-langs.svg?v=202612201313" width="410">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/weekly.svg?v=202612201025">
-    <img alt="Contributions per week over the last year" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/weekly.svg?v=202612201025" width="410">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/dark/weekly.svg?v=202612201313">
+    <img alt="Contributions per week over the last year" src="https://raw.githubusercontent.com/ssbarbee/ssbarbee/main/profile/light/weekly.svg?v=202612201313" width="410">
   </picture>
   <br>
   <sub>Contributions include private work as an anonymous count. Everything else, languages included, covers public repositories only.</sub>
@@ -41,8 +41,8 @@
 ### Side project
 
 <p>
-  <a href="https://apps.garmin.com/apps/4677986b-4b6e-4571-b9a8-07746c9b21a0"><b>vozduh.eco</b></a>: PM10, PM2.5 and temperature for 20 North Macedonian cities on Garmin watches, from <a href="https://pulse.eco/">pulse.eco</a>'s sensors.
-  <a href="https://apps.garmin.com/apps/4677986b-4b6e-4571-b9a8-07746c9b21a0">Connect IQ Store</a> · <a href="https://github.com/ssbarbee/vozduh-eco-garmin">Source</a>
+  <a href="https://apps.garmin.com/apps/4677986b-4b6e-4571-b9a8-07746c9b21a0"><b>eco.vozduh</b></a>: PM10, PM2.5 and temperature for 20 North Macedonian cities on Garmin watches, from <a href="https://pulse.eco/">pulse.eco</a>'s sensors.
+  <a href="https://apps.garmin.com/apps/4677986b-4b6e-4571-b9a8-07746c9b21a0">Connect IQ Store</a> · <a href="https://github.com/ssbarbee/eco-vozduh-garmin">Source</a>
 </p>
 
 ### Tech stack
@@ -80,7 +80,7 @@
      white badge text readable in both themes. -->
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ssbarbee&amp;label=Profile%20views&amp;color=0b7285&amp;style=flat">
 
-<sub>Refreshed daily by GitHub Actions · Weather by <a href="https://open-meteo.com/">Open-Meteo</a> · Air quality by <a href="https://skopje.pulse.eco/">pulse.eco</a> · Last refresh: Sunday, December 20 at 11:25 AM GMT+1</sub>
+<sub>Refreshed daily by GitHub Actions · Weather by <a href="https://open-meteo.com/">Open-Meteo</a> · Air quality by <a href="https://skopje.pulse.eco/">pulse.eco</a> · Last refresh: Sunday, December 20 at 2:13 PM GMT+1</sub>
 
 <!---
 ssbarbee/ssbarbee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

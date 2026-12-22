@@ -41,7 +41,7 @@
 ### Side project
 
 <p>
-  <a href="https://apps.garmin.com/apps/4677986b-4b6e-4571-b9a8-07746c9b21a0"><b>Vozduh</b></a>: PM10, PM2.5 and temperature for 20 North Macedonian cities on Garmin watches, from <a href="https://pulse.eco/">pulse.eco</a>'s sensors.
+  <a href="https://apps.garmin.com/apps/4677986b-4b6e-4571-b9a8-07746c9b21a0"><b>Vozduh</b></a>: PM10, PM2.5 and temperature for 20 Macedonian cities on Garmin watches, from <a href="https://pulse.eco/">pulse.eco</a>'s sensors.
   <a href="https://apps.garmin.com/apps/4677986b-4b6e-4571-b9a8-07746c9b21a0">Connect IQ Store</a> · <a href="https://github.com/ssbarbee/vozduh-garmin">Source</a>
 </p>
 

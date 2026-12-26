@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">ssbarbee&#39;s GitHub Stats</title>
-<desc id="desc">Total Stars Earned: 23, All contributions (last year): 25151, Total Commits (last year): 1144, Total PRs: 319, Total Issues: 244, Contributed to (last year): 9, Rank: A-</desc>
+<desc id="desc">Total Stars Earned: 23, All contributions (last year): 25242, Total Commits (last year): 1145, Total PRs: 319, Total Issues: 244, Contributed to (last year): 9, Rank: A-</desc>
 <style>
   .header { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #7cebf5; }
   .stat { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #e6edf3; }
@@ -36,6 +36,6 @@
 <g class="fade-in" style="animation-delay: 440ms"><path class="icon" fill-rule="evenodd" transform="translate(25, 138)" d="M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8zm9 3a1 1 0 11-2 0 1 1 0 012 0zm-.25-6.25a.75.75 0 00-1.5 0v3.5a.75.75 0 001.5 0v-3.5z"/><text class="stat" x="50" y="150.5">Total Issues:</text><text class="stat" x="262" y="150.5">244</text></g>
 <g class="fade-in" style="animation-delay: 550ms"><path class="icon" fill-rule="evenodd" transform="translate(25, 160)" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/><text class="stat" x="50" y="172.5">Contributed to (last year):</text><text class="stat" x="262" y="172.5">9</text></g>
 <circle cx="380.5" cy="110.5" r="40" fill="none" stroke="#7cebf5" stroke-width="6" opacity="0.2"/>
-<circle cx="380.5" cy="110.5" r="40" fill="none" stroke="#7cebf5" stroke-width="6" class="ring-draw" opacity="0.8" stroke-linecap="round" stroke-dasharray="251.32741228718345" stroke-dashoffset="92.49493944747428" transform="rotate(-90 380.5 110.5)"/>
+<circle cx="380.5" cy="110.5" r="40" fill="none" stroke="#7cebf5" stroke-width="6" class="ring-draw" opacity="0.8" stroke-linecap="round" stroke-dasharray="251.32741228718345" stroke-dashoffset="92.49007695568906" transform="rotate(-90 380.5 110.5)"/>
 <g class="fade-in" style="animation-delay: 900ms"><text class="rank" x="380.5" y="110.5" text-anchor="middle" dominant-baseline="central">A-</text></g>
 </svg>
